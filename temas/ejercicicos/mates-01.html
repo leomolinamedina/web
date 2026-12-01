@@ -39,6 +39,7 @@
         <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
         <!-- <script src="../assets/js/mario.js" defer></script> -->
         <script type="module" src="../../assets/js/ejercicios/comun/mates.js" defer></script>
+        <script type="module" src="../../assets/js/ejercicios/strinsg.js" defer></script>
 
         <!-- Título de la pestaña del navegador -->
         <title>Pagina de Mario</title>
@@ -154,6 +155,33 @@
                     </form>
 
                     <output id="mates-04"></output>
+                </article>
+            </section>
+
+            <section class="problema">
+                <article>
+                    <h4>1.- Generador de nombre de usuario</h4>
+                    <p class="usa">
+                        Usa <code>trim</code>, <code>charAt</code>, <code>toUpperCase</code>,
+                        <code>toLowerCase</code>, <code>replaceAll</code> y <code>length</code>.
+                    </p>
+                    <form id="formUsuario" class="form form-mates">
+                        <ul class="campo">
+                            <li>
+                                <label for="usuarioNombre">Nombre</label>
+                                <input type="text" id="usuarioNombre" name="usuarioNombre" placeholder="Tu nombre" required />
+                            </li>
+                            <li>
+                                <label for="usuarioApellido">Primer apellido</label>
+                                <input type="text" id="usuarioApellido" name="usuarioApellido" placeholder="Tu primer apellido" required />
+                            </li>
+                        </ul>
+                        <p class="botones">
+                            <button type="submit">Generar usuario</button>
+                            <button type="reset" class="secundario">Borrar</button>
+                        </p>
+                        <output id="strings-01" role="status"></output>
+                    </form>
                 </article>
             </section>
         </main>
