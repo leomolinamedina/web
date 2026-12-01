@@ -122,6 +122,19 @@ form.form p#errores.danger {
     color: tomato;
 }
 
+button {
+    background-color: #283a6f;
+    color: #fff;
+    padding: 1em 1.5em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form.form-mates ul {
+    flex-direction: column;
+}
+
 /* Estilos generales para los desplegables */
 select {
     appearance: none;
